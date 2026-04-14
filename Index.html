@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dan's Hottest Deals</title>
+  <meta name="description" content="Selected new BMW opportunities available within 2 weeks, presented by Daniel Cane at Hedin Automotive BMW Ruxley." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2.4rem, 1.2rem + 3.4vw, 5rem);
+      --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-5: 1.25rem;
+      --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem; --space-16: 4rem;
+      --color-bg: #f7f6f2; --color-surface: #f9f8f5; --color-surface-2: #ffffff; --color-surface-offset: #efece6;
+      --color-border: #d8d3cb; --color-divider: #e3dfd8; --color-text: #1f1d18; --color-text-muted: #6d6b66;
+      --color-primary: #0b5c63; --color-highlight: #d9e7e5; --color-success: #315f18;
+      --radius-md: .8rem; --radius-lg: 1.1rem; --radius-xl: 1.5rem; --radius-full: 999px;
+      --shadow-sm: 0 1px 2px rgba(22,22,22,.05); --shadow-md: 0 10px 30px rgba(22,22,22,.08);
+      --content: 1200px; --font-display: 'Instrument Serif', Georgia, serif; --font-body: 'Inter', system-ui, sans-serif;
+    }
+    [data-theme="dark"] {
+      --color-bg: #151412; --color-surface: #1c1b18; --color-surface-2: #23211f; --color-surface-offset: #282622;
+      --color-border: #3b3834; --color-divider: #2b2925; --color-text: #ece8e1; --color-text-muted: #b3ada5;
+      --color-primary: #67a6ad; --color-highlight: #263534; --color-success: #86ba65; --shadow-sm: 0 1px 2px rgba(0,0,0,.25); --shadow-md: 0 10px 30px rgba(0,0,0,.28);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; min-height: 100vh; font-family: var(--font-body); font-size: var(--text-base); line-height: 1.55; background: var(--color-bg); color: var(--color-text); }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(calc(100% - 2rem), var(--content)); margin-inline: auto; }
+    .site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter: blur(14px); border-bottom: 1px solid var(--color-divider); }
+    .header-inner, .section-head, .footer-box { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .header-inner { padding: .9rem 0; }
+    .brand { display: flex; align-items: center; gap: .85rem; font-weight: 700; }
+    .brand svg { width: 34px; height: 34px; color: var(--color-primary); }
+    .brand small, .muted, .section-head p, .hero-copy p, .terms p, .terms li { color: var(--color-text-muted); }
+    .brand small { display: block; font-size: var(--text-xs); }
+    .header-actions, .button-row, .deal-actions { display: flex; gap: .75rem; flex-wrap: wrap; }
+    .theme-toggle, .header-link, .button { border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); border-radius: var(--radius-full); padding: .9rem 1.15rem; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+    .header-link.primary, .button.primary { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
+    .hero { padding: clamp(4rem, 8vw, 7rem) 0 3rem; }
+    .hero-grid, .meta-box, .terms-grid { display: grid; gap: 1.5rem; }
+    .hero-grid { grid-template-columns: 1.1fr .9fr; align-items: end; }
+    .eyebrow { display: inline-flex; padding: .45rem .8rem; background: var(--color-highlight); color: var(--color-primary); border-radius: var(--radius-full); font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; }
+    h1, h2, h3 { margin: 0; line-height: 1.05; }
+    h1 { font-family: var(--font-display); font-size: var(--text-2xl); max-width: 10ch; margin-top: 1rem; }
+    .hero-card, .terms, .deal-card, .meta-box { background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-xl); box-shadow: var(--shadow-sm); }
+    .hero-card, .terms { padding: 1.5rem; }
+    .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: .75rem; margin-top: 1rem; }
+    .stat { padding: 1rem; border-radius: var(--radius-lg); background: var(--color-bg); border: 1px solid var(--color-divider); }
+    .meta-strip, section { padding: 2.25rem 0; }
+    .meta-box { grid-template-columns: 1.2fr .8fr .8fr; padding: 1.25rem; }
+    .meta-box div:not(:last-child) { border-right: 1px solid var(--color-divider); padding-right: 1rem; }
+    .section-head { align-items: end; margin-bottom: 1.5rem; }
+    .deals-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; }
+    .deal-card { overflow: hidden; }
+    .image-shell { aspect-ratio: 16/10; background: linear-gradient(135deg, var(--color-surface-offset), var(--color-surface)); }
+    .placeholder-image { width: 100%; height: 100%; display: grid; place-items: center; background: radial-gradient(circle at top right, color-mix(in srgb, var(--color-primary) 14%, transparent), transparent 35%), linear-gradient(160deg, var(--color-surface-offset), var(--color-surface-2)); color: var(--color-text-muted); font-weight: 700; }
+    .placeholder-image span { border: 1px dashed var(--color-border); border-radius: var(--radius-full); padding: .65rem 1rem; background: color-mix(in srgb, var(--color-surface) 75%, transparent); }
+    .deal-body { padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
+    .deal-top { display: flex; justify-content: space-between; gap: .75rem; align-items: start; }
+    .deal-badge, .specs span { font-size: var(--text-xs); border-radius: var(--radius-full); }
+    .deal-badge { color: var(--color-primary); background: var(--color-highlight); padding: .4rem .65rem; font-weight: 700; }
+    .specs { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .specs span { color: var(--color-text-muted); border: 1px solid var(--color-divider); background: var(--color-bg); padding: .45rem .65rem; }
+    .price-box { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+    .cell { border: 1px solid var(--color-divider); border-radius: var(--radius-lg); padding: 1rem; background: var(--color-bg); }
+    .label { display: block; color: var(--color-text-muted); font-size: var(--text-xs); margin-bottom: .25rem; }
+    .rrp { text-decoration: line-through; color: var(--color-text-muted); font-weight: 600; }
+    .offer { color: var(--color-success); font-weight: 800; font-size: var(--text-lg); }
+    .terms-grid { grid-template-columns: 1fr 1fr; }
+    .site-footer { padding: 3rem 0 4rem; color: var(--color-text-muted); }
+    .footer-box { border-top: 1px solid var(--color-divider); padding-top: 1.25rem; align-items: start; }
+    @media (max-width: 1080px) {
+      .hero-grid, .meta-box, .terms-grid { grid-template-columns: 1fr; }
+      .deals-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .meta-box div:not(:last-child) { border-right: 0; border-bottom: 1px solid var(--color-divider); padding-bottom: .75rem; }
+    }
+    @media (max-width: 720px) {
+      .header-inner, .section-head, .footer-box, .header-actions, .button-row, .deal-actions { flex-direction: column; align-items: stretch; }
+      .deals-grid, .price-box, .stats { grid-template-columns: 1fr; }
+      .theme-toggle, .header-link, .button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Dan's Hottest Deals home">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="6" y="10" width="52" height="44" rx="14" stroke="currentColor" stroke-width="3"/>
+          <path d="M18 40L28 24L36 34L46 20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="46" cy="20" r="4" fill="currentColor"/>
+        </svg>
+        <span>Dan's Hottest Deals<small>New BMW opportunities available within 2 weeks</small></span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">◐</button>
+        <a class="header-link" href="#details">Important information</a>
+        <a class="header-link primary" href="https://cal.eu/danbmwruxley/bmw-ruxley-appointment-with-dan-in-sales" target="_blank" rel="noopener noreferrer">Face to face appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Presented by Daniel Cane</span>
+          <h1>Hot right now stock, available within 2 weeks.</h1>
+          <p>Browse Daniel Cane's selected new BMW opportunities at Hedin Automotive BMW Ruxley. Finance may be available on selected vehicles, subject to status and retailer confirmation.</p>
+          <p class="muted"><strong>Booking note:</strong> Please include the relevant deal number in the additional notes section when booking so the correct vehicle can be prepared for your enquiry.</p>
+          <div class="button-row">
+            <a class="button primary" href="https://cal.eu/danbmwruxley/bmw-ruxley-appointment-with-dan-in-sales" target="_blank" rel="noopener noreferrer">Face to face appointment</a>
+            <a class="button" href="https://cal.eu/danbmwruxley/telephone-appointment" target="_blank" rel="noopener noreferrer">Phone appointment</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Offer overview">
+          <span class="eyebrow">Why enquire here</span>
+          <p class="muted">Each featured vehicle below has a deal reference, making it simple to quote the exact BMW you'd like to discuss when booking with Daniel Cane.</p>
+          <div class="stats">
+            <div class="stat"><strong>Available fast</strong><span>Selected vehicles within 2 weeks</span></div>
+            <div class="stat"><strong>Deal references</strong><span>Simple to mention when booking</span></div>
+            <div class="stat"><strong>Flexible contact</strong><span>Showroom or phone appointment</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="meta-strip">
+      <div class="container meta-box">
+        <div><strong>Selected opportunities</strong><br>Chosen new BMW vehicles available to discuss with Daniel Cane.</div>
+        <div><strong>Finance availability</strong><br>Finance may be available on selected vehicles, subject to status and retailer confirmation.</div>
+        <div><strong>Availability</strong><br>Vehicles, prices and specifications remain subject to confirmation.</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Current selection</span>
+            <h2>Featured opportunities</h2>
+            <p>Use the deal reference shown on each vehicle when booking an appointment so the right details can be prepared for you.</p>
+          </div>
+        </div>
+        <div class="deals-grid">
+          <article class="deal-card">
+            <div class="image-shell"><div class="placeholder-image"><span>Deal image coming soon</span></div></div>
+            <div class="deal-body">
+              <div class="deal-top"><div><span class="label">Deal #01</span><h3>BMW 120 M Sport</h3></div><span class="deal-badge">Available</span></div>
+              <div class="specs"><span>Alpine White</span><span>Technology Pack</span><span>19" alloys</span><span>Comfort Pack</span></div>
+              <div class="price-box">
+                <div class="cell"><span class="label">BMW RRP</span><span class="rrp">£39,995</span></div>
+                <div class="cell"><span class="label">Offer price</span><span class="offer">£36,995</span></div>
+              </div>
+              <div class="deal-actions">
+                <a class="button primary" href="https://cal.eu/danbmwruxley/bmw-ruxley-appointment-with-dan-in-sales" target="_blank" rel="noopener noreferrer">Find out more</a>
+                <a class="button" href="https://cal.eu/danbmwruxley/telephone-appointment" target="_blank" rel="noopener noreferrer">Phone appointment</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="image-shell"><div class="placeholder-image"><span>Deal image coming soon</span></div></div>
+            <div class="deal-body">
+              <div class="deal-top"><div><span class="label">Deal #02</span><h3>BMW X1 xLine</h3></div><span class="deal-badge">Available</span></div>
+              <div class="specs"><span>Black Sapphire</span><span>Parking Assistant</span><span>Heated seats</span><span>Live Cockpit Plus</span></div>
+              <div class="price-box">
+                <div class="cell"><span class="label">BMW RRP</span><span class="rrp">£43,250</span></div>
+                <div class="cell"><span class="label">Offer price</span><span class="offer">£40,495</span></div>
+              </div>
+              <div class="deal-actions">
+                <a class="button primary" href="https://cal.eu/danbmwruxley/bmw-ruxley-appointment-with-dan-in-sales" target="_blank" rel="noopener noreferrer">Find out more</a>
+                <a class="button" href="https://cal.eu/danbmwruxley/telephone-appointment" target="_blank" rel="noopener noreferrer">Phone appointment</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="image-shell"><div class="placeholder-image"><span>Deal image coming soon</span></div></div>
+            <div class="deal-body">
+              <div class="deal-top"><div><span class="label">Deal #03</span><h3>BMW i4 eDrive40 M Sport</h3></div><span class="deal-badge">Available</span></div>
+              <div class="specs"><span>Skyscraper Grey</span><span>M Sport Pro</span><span>HK audio</span><span>Comfort Access</span></div>
+              <div class="price-box">
+                <div class="cell"><span class="label">BMW RRP</span><span class="rrp">£58,750</span></div>
+                <div class="cell"><span class="label">Offer price</span><span class="offer">£54,995</span></div>
+              </div>
+              <div class="deal-actions">
+                <a class="button primary" href="https://cal.eu/danbmwruxley/bmw-ruxley-appointment-with-dan-in-sales" target="_blank" rel="noopener noreferrer">Find out more</a>
+                <a class="button" href="https://cal.eu/danbmwruxley/telephone-appointment" target="_blank" rel="noopener noreferrer">Phone appointment</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="image-shell"><div class="placeholder-image"><span>Coming soon</span></div></div>
+            <div class="deal-body">
+              <div class="deal-top"><div><span class="label">Deal #04</span><h3>Further opportunity coming soon</h3></div><span class="deal-badge">Coming soon</span></div>
+              <div class="specs"><span>New BMW</span><span>Available within 2 weeks</span></div>
+              <div class="deal-actions"><a class="button" href="#details">Check back soon</a></div>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="image-shell"><div class="placeholder-image"><span>Coming soon</span></div></div>
+            <div class="deal-body">
+              <div class="deal-top"><div><span class="label">Deal #05</span><h3>Further opportunity coming soon</h3></div><span class="deal-badge">Coming soon</span></div>
+              <div class="specs"><span>New BMW</span><span>Available within 2 weeks</span></div>
+              <div class="deal-actions"><a class="button" href="#details">Check back soon</a></div>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="image-shell"><div class="placeholder-image"><span>Coming soon</span></div></div>
+            <div class="deal-body">
+              <div class="deal-top"><div><span class="label">Deal #06</span><h3>Further opportunity coming soon</h3></div><span class="deal-badge">Coming soon</span></div>
+              <div class="specs"><span>New BMW</span><span>Available within 2 weeks</span></div>
+              <div class="deal-actions"><a class="button" href="#details">Check back soon</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="details">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Important information</span>
+            <h2>Before you book</h2>
+            <p>These notes are here to keep the page clear and transparent for customers viewing selected BMW opportunities.</p>
+          </div>
+        </div>
+        <div class="terms-grid">
+          <div class="terms">
+            <h3>Key information</h3>
+            <ul>
+              <li>These featured vehicle opportunities are selected and presented by Daniel Cane at Hedin Automotive BMW Ruxley.</li>
+              <li>They are intended as a curated selection of selected new BMW opportunities and do not represent the full range of BMW UK offers or all retailer stock.</li>
+              <li>All vehicles, prices, specifications and availability are subject to change and retailer confirmation.</li>
+              <li>Vehicles shown are expected to be available within 2 weeks, subject to retailer confirmation.</li>
+              <li>Finance may be available on selected vehicles, subject to status, terms and retailer confirmation.</li>
+              <li>When booking a face to face or phone appointment, please include the relevant deal number in the additional notes section.</li>
+            </ul>
+          </div>
+          <div class="terms">
+            <h3>Helpful note</h3>
+            <p>Including the correct deal number when booking helps ensure the right vehicle details are prepared for your enquiry. If a specific vehicle is no longer available, Daniel Cane will advise on the nearest suitable alternative.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-box">
+      <div>Selected new BMW opportunities presented by Daniel Cane at Hedin Automotive BMW Ruxley.</div>
+      <div>Prices, specifications and availability remain subject to confirmation. Finance may be available on selected vehicles, subject to status and retailer terms.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.querySelector('[data-theme-toggle]');
+      const root = document.documentElement;
+      let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.setAttribute('data-theme', theme);
+      function renderSymbol() {
+        toggle.textContent = theme === 'dark' ? '☼' : '◐';
+        toggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+      renderSymbol();
+      toggle.addEventListener('click', function () {
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+        renderSymbol();
+      });
+    }());
+  </script>
+</body>
+</html>
